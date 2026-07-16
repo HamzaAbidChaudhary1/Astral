@@ -1,0 +1,1 @@
+Input: Screenshot or URL.Action: Extract complete design system (colors, fonts, spacing, components, motion).Output: design.md, tokens.css, tokens.json, and scaffolded component library (React/Vue/Svelte).

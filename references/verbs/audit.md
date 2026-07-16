@@ -1,0 +1,1 @@
+Input: File, URL, or component.Action: Run the 64-gate slop test.Output: Ranked punch list of anti-pattern violations. No edits made.

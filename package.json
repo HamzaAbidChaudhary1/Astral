@@ -1,0 +1,23 @@
+{
+  "name": "astral-skill",
+  "version": "1.0.0",
+  "description": "A NASA-grade design skill for AI coding assistants that eliminates AI slop and generates high-precision UIs.",
+  "main": "SKILL.md",
+  "scripts": {
+    "dev": "npx serve site"
+  },
+  "keywords": [
+    "ai",
+    "design-system",
+    "nasa",
+    "claude-code",
+    "cursor",
+    "ui-design",
+    "slop-test"
+  ],
+  "author": "Astral Contributors",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}

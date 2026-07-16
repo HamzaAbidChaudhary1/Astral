@@ -1,0 +1,1 @@
+Input: Existing page + optional --mood flag.Action: Replace structural fingerprint, preserve content and brand.Rule: Must use a different macrostructure than the input.

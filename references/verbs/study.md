@@ -1,0 +1,1 @@
+Input: Screenshot or URL.Action: Extract macrostructure, archetypes, type-pairing, color anchor, rhythm.Output: Diagnosis and optional rebuild.
