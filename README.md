@@ -3,100 +3,113 @@
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.0.0-green)](package.json)
 
-**Astral** is a high-integrity instruction set for AI coding assistants (Claude Code, Cursor, Codex). It eliminates generic "AI slop" by enforcing a rigorous 64-point quality system, forcing generated UIs to achieve professional, structural, and technical precision.
-
-> **⚠️ Important:** The `references/` folder is **mandatory**. The AI must load these files to pass the strict quality gates. Use the installation methods below to ensure everything is bundled correctly.
+> **Eliminate AI slop with a 64-point quality gate system.**
 
 ---
 
-## 🚀 Quick Install
+## 🧭 At a Glance
 
-Add the skill to your AI coding assistant in seconds using the standard Skills CLI:
+| Question | Answer |
+| :--- | :--- |
+| **📦 What** | A strict, machine-readable instruction set for AI coding assistants that enforces a 64-gate quality test on every generated UI. |
+| **👥 Who** | Engineers and teams using **Claude Code**, **Cursor**, or **Codex** who want reliable, professional-grade UI output without babysitting the AI. |
+| **🔥 Why different** | Bans generic AI patterns (Inter/Roboto fonts, purple-cyan gradients, 3-column grids, centered heroes, `#000`/`#fff`, `transition-all`). Enforces OKLCH colors, APCA contrast, 22 unique macrostructures, and aerospace-grade microinteractions. |
+| **▶️ Click next** | See **"Get Started"** below — install in 5 seconds or preview the design system locally. |
 
+---
+
+## 🚀 Get Started (Click Next)
+
+**Option 1 — Install the skill** (recommended):
 ```bash
 npx skills add HamzaAbidChaudhary1/Astral
-Re-run the same command anytime to pull the latest updates.
+Re-run anytime to pull updates.
 
-📦 Manual Installation
-If you prefer a manual setup, copy the entire repository contents (or specific files) to the appropriate location:
+Option 2 — Preview the design system locally:
 
-Environment	Path	Instructions
-Claude Code	~/.claude/skills/astral/	Copy the entire repo (including references/) into this directory.
-Cursor	.cursor/rules/astral.mdc	Copy the body of SKILL.md (skip YAML frontmatter). (Note: For full strictness, the AI may need direct access to the references/ folder).
-Codex	~/.codex/skills/astral/ (personal)
-.codex/skills/astral/ (project)	Copy the entire repo into either location.
+bash
+git clone https://github.com/HamzaAbidChaudhary1/Astral
+cd Astral
+npm install && npm run dev
+⚠️ Critical: The references/ folder must be present for the AI to pass the 64-gate Slop Test. The npx skills add command bundles everything correctly. If you manually copy just SKILL.md without references/, the strict quality checks will fail.
+
+📦 Manual Installation (if not using npx skills add)
+Copy the entire repo (or specific files) to the appropriate location:
+
+Environment	Path	What to copy
+Claude Code	~/.claude/skills/astral/	Entire repo (SKILL.md + references/)
+Cursor	.cursor/rules/astral.mdc	Body of SKILL.md (skip frontmatter). Note: ensure references/ is accessible.
+Codex	~/.codex/skills/astral/	Entire repo (personal or project-scoped)
 ✨ Core Features
-🛡️ 64-Gate Slop Test — Strict quality gates covering typography, color, layout, motion, accessibility, content, and code structure.
+🛡️ 64-Gate Slop Test — Comprehensive gates covering typography, color, layout, motion, accessibility, content, and code structure.
 
-🎨 Advanced Design Tokens — Uses OKLCH color spaces, a 4-pt spacing grid, 12-column asymmetric layouts, and semantic naming.
+🎨 Advanced Design Tokens — OKLCH color system, 4-pt spacing grid, 12-column asymmetric layouts, and semantic CSS variables.
 
-🧩 Pre-coded Components — Ready-to-use starter components for React, Vue, and Svelte (Hero, Mission Control, Stat Grid, Timeline, Data Table, and more).
+🧩 Pre-coded Components — Starter components for React (Hero, MissionControl, StatGrid), Vue (Card, Timeline), and Svelte (DataTable, Navbar).
 
-⚡ 5 Core Action Verbs — Control exactly how the AI interacts with your code:
+⚡ 5 Action Verbs — Control the AI with precision:
 
 default — Standard design generation flow.
 
-audit — Run the full 64-gate slop test on existing files or UIs.
+audit — Run the full 64-gate slop test on existing files/URLs.
 
-redesign — Replace the structural fingerprint while preserving brand/content.
+redesign — Replace the structural fingerprint while preserving content and brand.
 
-study — Extract and diagnose the design system of any screenshot or URL.
+study — Extract and diagnose the design system from any screenshot or URL.
 
-moodboard — Extract a complete design system (colors, fonts, tokens, components) from a reference URL.
+moodboard — Extract a complete design system (colors, fonts, tokens, components) from a reference.
 
 📂 Repository Structure
 text
 Astral/
-├── SKILL.md              # Master instruction file (the core prompt)
-├── references/           # CRITICAL: Design rules & Slop Test gates
+├── SKILL.md              # Master instruction file (core prompt)
+├── references/           # CRITICAL: All Slop Test gates & design rules
 │   ├── anti-patterns.md  # The 64-point quality checklist
-│   ├── color.md          # OKLCH color system & APCA contrast
-│   ├── typography.md     # Space Grotesk, Inter, JetBrains Mono rules
-│   ├── layout-and-space.md # 12-column grid & 4-pt spacing scale
-│   ├── motion.md         # Transform/opacity only, reduced motion support
+│   ├── color.md          # OKLCH & APCA contrast rules
+│   ├── typography.md     # Space Grotesk, Inter, JetBrains Mono
+│   ├── layout-and-space.md # 12-column grid & 4-pt spacing
+│   ├── motion.md         # Transform/opacity only, reduced motion
 │   ├── microinteractions.md # 8-state interaction patterns
 │   ├── macrostructures.md # 22 distinct page shapes
 │   └── ...               # (design-system, copy, component-cookbook, etc.)
-├── components/           # Starter UI components by framework
+├── components/           # Starter UI components
 │   ├── react/            # Hero, MissionControl, StatGrid
 │   ├── vue/              # Card, Timeline
 │   └── svelte/           # DataTable, Navbar
 ├── site/                 # Local preview/demo page
 │   ├── index.html        # UI demo with theme toggles
 │   └── tokens.css        # CSS custom properties (DeepSpace, Solar, etc.)
-├── package.json          # Dev dependencies (serve)
+├── package.json          # Dev dependencies
 ├── LICENSE               # MIT License
 └── README.md             # This file
-🖥️ Preview Locally
-To see the design tokens and macrostructures in action, run the included demo site:
+🧠 How the Skill Works (Under the Hood)
+When invoked, the AI executes a deterministic workflow:
 
-bash
-npm install
-npm run dev
-This spins up a local preview of the design system, allowing you to toggle between different themes (Deep Space, Solar Flare, Lunar, Nebula) and inspect the strict compliance gates.
+Pre-flight scan — Validates environment and loads context.
 
-🧠 How It Works
-When you invoke the skill (e.g., by asking the AI to "design a dashboard" or explicitly calling /astral audit on a page), the AI executes a deterministic workflow:
+Context Gate — Reads all references/ files to load design rules.
 
-Pre-flight scan — Validates the environment and loads context.
+Macrostructure Pick — Selects one of 22 page shapes (ensuring no two outputs look the same).
 
-Context Gate — Checks the references/ folder for design rules.
+Theme Routing — Applies the default DeepSpace theme (or alternates).
 
-Macrostructure Pick — Selects one of 22 page shapes (ensuring no two consecutive outputs look the same).
-
-Theme Routing — Applies the default DeepSpace theme or alternates.
-
-Build & Enforce — Generates the UI while continuously running the 64-gate slop test.
+Build & Enforce — Generates UI while continuously running the 64-gate slop test.
 
 Emission — Outputs HTML/CSS/JS that strictly follows the protocol.
 
-🔒 The skill is designed to be strict. If the AI attempts to use banned fonts, pure black/white hex codes, centered-everything layouts, or transition-all, the Slop Test will flag it immediately.
+🔒 Strict by design: Banned patterns are rejected in real-time. No Inter on headings. No purple-cyan gradients. No centered-everything heroes. No transition-all. If it fails a gate, the AI must revise.
 
 🤝 Contributing
-Astral is open-source and community-driven. To contribute:
+Astral is open-source and community-driven.
 
 Fork the repository.
 
 Make your changes (ensure they pass the 64-gate Slop Test logic).
 
 Submit a pull request with a clear description of your modifications.
+
+📄 License
+Distributed under the MIT License. See LICENSE for more information.
+
+🙏 Acknowledgments
+Built for the AI engineering community, Astral draws inspiration from precision-critical industries and aerospace-grade design thinking, compiled into a strict, machine-readable rule-set for modern AI coding assistants.
